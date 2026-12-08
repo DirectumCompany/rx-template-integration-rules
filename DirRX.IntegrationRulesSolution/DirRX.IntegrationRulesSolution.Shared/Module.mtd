@@ -32,9 +32,11 @@
   "IsolatedAssemblyName": "DirRX.IntegrationRulesSolution.Isolated",
   "IsolatedNamespace": "DirRX.IntegrationRulesSolution.Isolated",
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "DirRX",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "DirRX.IntegrationRulesSolution",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "DirRX.IntegrationRulesSolution.Server",
   "ServerNamespace": "DirRX.IntegrationRulesSolution.Server",
   "SharedAssemblyName": "DirRX.IntegrationRulesSolution.Shared",
@@ -45,7 +47,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",
